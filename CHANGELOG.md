@@ -54,5 +54,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Frontend production build: pass.
 - Runtime smoke checks: pass.
 
-[unreleased]: https://github.com/N1KH1LT0X1N/Parmar/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/N1KH1LT0X1N/Parmar/releases/tag/v1.0.0
+[unreleased]: https://github.com/nikhilpravinpise/Parmar/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/nikhilpravinpise/Parmar/releases/tag/v1.0.0

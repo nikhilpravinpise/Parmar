@@ -1,9 +1,9 @@
 # AI Outbound Calling Agent
 
-![CI](https://github.com/N1KH1LT0X1N/Parmar/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/nikhilpravinpise/Parmar/actions/workflows/ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)
-![Node 18+](https://img.shields.io/badge/node-18+-brightgreen.svg)
+![Node 20+](https://img.shields.io/badge/node-20+-brightgreen.svg)
 
 A production-ready open-source template for AI-powered outbound calling. Upload leads via CSV, queue campaigns, and let an AI voice agent qualify prospects via phone. Hot leads are automatically forwarded to a human manager via Twilio.
 
@@ -37,7 +37,7 @@ CSV Upload  -->  Campaign Queue  -->  Vapi Outbound Call
 **Option A — Docker (recommended)**
 
 ```bash
-git clone https://github.com/N1KH1LT0X1N/Parmar.git
+git clone https://github.com/nikhilpravinpise/Parmar.git
 cd Parmar
 cp .env.example .env
 # Fill in VAPI_API_KEY, VAPI_ASSISTANT_ID, VAPI_PHONE_NUMBER_ID,
@@ -48,7 +48,7 @@ docker compose up
 **Option B — Local**
 
 ```bash
-git clone https://github.com/N1KH1LT0X1N/Parmar.git
+git clone https://github.com/nikhilpravinpise/Parmar.git
 cd Parmar
 cp .env.example .env
 # Edit .env with your credentials
@@ -142,6 +142,7 @@ cd frontend && npm run test && npm run build
 - Enable `TWILIO_VALIDATE_SIGNATURE=true` and `VAPI_WEBHOOK_SECRET`.
 - Set `DASHBOARD_API_KEY` and consider adding OAuth/SAML for dashboard access.
 - Review rate limits and concurrency settings for your call volume.
+- The image does not contain a `.env` file. When running the container directly (without Compose), pass configuration with `-e VAR=value` flags; Compose injects them automatically via `env_file`.
 
 ## Contributing
 

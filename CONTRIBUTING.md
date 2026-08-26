@@ -64,7 +64,7 @@ pre-commit install
 
 ## Reporting Bugs
 
-Please use the [bug report issue template](https://github.com/N1KH1LT0X1N/Parmar/issues/new/choose) and include:
+Please use the [bug report issue template](https://github.com/nikhilpravinpise/Parmar/issues/new/choose) and include:
 
 - Steps to reproduce.
 - Expected vs actual behavior.
